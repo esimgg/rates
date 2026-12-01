@@ -52,7 +52,7 @@ serviceid,plmn,country_code,carrier,operator,networks,data_eur_per_mb,incoming_c
 40971,24001,SE,Telia,Telia Sverige AB,245,0.0021,0.0,0.37,0.24,True,True,True,True
 40971,24002,SE,Tre,Hi3G Access AB,345,0.0013,0.0,0.37,0.24,True,True,True,True
 40971,24004,SE,Tre / Telenor (3GIS),3G Infrastructure Services AB,,0.0013,0.0,0.37,0.24,True,True,True,True
-40971,24007,SE,Tele2,Tele2 Sverige AB,245,0.0013,0.0,0.37,0.24,True,True,True,True
+40971,24007,SE,Tele2,Tele2 Sverige AB,45,0.0013,0.0,0.37,0.24,True,True,True,True
 40971,24008,SE,Telenor,Telenor Sverige AB,45,0.0021,0.0,0.37,0.24,True,True,True,True
 40971,24010,SE,Tele2,Tele2 Sverige AB,,0.0013,0.0,0.37,0.24,True,True,True,True
 40971,24024,SE,Tele2 / Telenor (Net4Mobility),Net4Mobility HB,,0.0021,0.0,0.37,0.24,True,True,True,True

@@ -921,7 +921,7 @@
       "country_code": "SE",
       "carrier": "Tele2",
       "operator": "Tele2 Sverige AB",
-      "networks": "245",
+      "networks": "45",
       "data": 0.0013,
       "incoming_call": 0.0,
       "outgoing_call": 0.37,
