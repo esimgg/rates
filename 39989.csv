@@ -50,7 +50,7 @@ serviceid,plmn,country_code,carrier,operator,networks,data_eur_per_mb,incoming_c
 39989,23806,DK,3,Hi3G Denmark ApS,45,0.0013,0.0,0.49,0.24,True,True,True,True
 39989,23820,DK,Norlys,Norlys Telco A/S,245,0.0021,0.0,0.49,0.24,True,True,True,True
 39989,24001,SE,Telia,Telia Sverige AB,245,0.0021,0.0,0.37,0.24,True,True,True,True
-39989,24002,SE,Tre,Hi3G Access AB,345,0.0013,0.0,0.37,0.24,True,True,True,True
+39989,24002,SE,Tre,Hi3G Access AB,45,0.0013,0.0,0.37,0.24,True,True,True,True
 39989,24004,SE,Tre / Telenor (3GIS),3G Infrastructure Services AB,,0.0013,0.0,0.37,0.24,True,True,True,True
 39989,24007,SE,Tele2,Tele2 Sverige AB,45,0.0013,0.0,0.37,0.24,True,True,True,True
 39989,24008,SE,Telenor,Telenor Sverige AB,45,0.0021,0.0,0.37,0.24,True,True,True,True
